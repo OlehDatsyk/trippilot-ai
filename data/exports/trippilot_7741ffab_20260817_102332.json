@@ -1,0 +1,212 @@
+{
+  "trip": {
+    "id": "7741ffabf7cb4920b83b4c2a104ae4e9",
+    "title": "Kyiv",
+    "raw_request": "I want to travel from Manchester to Kyiv for 5 days in September with my girlfriend. My budget is \u00a32,400. I like history, food and museums.",
+    "origin": "Manchester",
+    "destination": "Kyiv",
+    "start_date": "2026-09-23",
+    "end_date": "2026-09-29",
+    "duration_days": 5,
+    "adults": 2,
+    "children": 0,
+    "travellers": 2,
+    "budget": 2400.0,
+    "currency": "GBP",
+    "travel_style": "mid-range",
+    "interests": [
+      "history",
+      "food",
+      "museum"
+    ],
+    "dietary_preferences": [],
+    "accommodation_preference": "apartment",
+    "transportation_preference": "car",
+    "activity_preferences": [],
+    "accessibility_requirements": "",
+    "special_requests": "Night life",
+    "status": "ready",
+    "is_demo": false,
+    "summary": "5-day mid-range trip to Kyiv for 2 traveller(s). Estimated total cost: 2600.00 GBP (this is an AI-generated estimate, not a live quote). Note: the automated review flagged some inconsistencies - see the review feedback for details.",
+    "assumptions": [
+      "assumed 2 adult travellers"
+    ],
+    "estimated_total": 2700.0,
+    "ai_provider_used": "openai",
+    "created_at": "2026-08-17T10:19:44.631370",
+    "updated_at": "2026-08-17T10:23:12.641211"
+  },
+  "itinerary": [
+    {
+      "id": "e8c622e463a3481ca2dbd2dc38d07372",
+      "trip_id": "7741ffabf7cb4920b83b4c2a104ae4e9",
+      "day_number": 1,
+      "date": "2026-09-23",
+      "morning": [
+        "Arrive in Kyiv",
+        "Check into hotel"
+      ],
+      "afternoon": [
+        "Visit the National Museum of the History of Ukraine"
+      ],
+      "evening": [
+        "Dinner at Puzata Hata"
+      ],
+      "estimated_cost": 40.0,
+      "transport_notes": "Local transport or walking within the city center.",
+      "food_recommendations": [
+        "Puzata Hata"
+      ],
+      "notes": "Take it easy on the first day to adjust to the new environment."
+    },
+    {
+      "id": "94f0f1d177714980bb090d6b69ae270c",
+      "trip_id": "7741ffabf7cb4920b83b4c2a104ae4e9",
+      "day_number": 2,
+      "date": "2026-09-24",
+      "morning": [
+        "Explore the Kyiv Pechersk Lavra"
+      ],
+      "afternoon": [
+        "Visit the Museum of the Great Patriotic War"
+      ],
+      "evening": [
+        "Dinner at Kanapa"
+      ],
+      "estimated_cost": 65.0,
+      "transport_notes": "Use public transport to reach the Lavra and museum.",
+      "food_recommendations": [
+        "Kanapa"
+      ],
+      "notes": "Wear comfortable shoes for walking around the Lavra."
+    },
+    {
+      "id": "f55c671855074aa885b0e7cc2066933d",
+      "trip_id": "7741ffabf7cb4920b83b4c2a104ae4e9",
+      "day_number": 3,
+      "date": "2026-09-25",
+      "morning": [
+        "Visit the National Art Museum of Ukraine"
+      ],
+      "afternoon": [
+        "Lunch at Varenichnaya Katyusha",
+        "Stroll through the Andriyivskyy Descent"
+      ],
+      "evening": [
+        "Free time to explore local shops"
+      ],
+      "estimated_cost": 30.0,
+      "transport_notes": "Walking distance from the museum to Andriyivskyy Descent.",
+      "food_recommendations": [
+        "Varenichnaya Katyusha"
+      ],
+      "notes": "Enjoy the artistic vibe of the area."
+    },
+    {
+      "id": "4c022fd137774351b7cd43bdf01802de",
+      "trip_id": "7741ffabf7cb4920b83b4c2a104ae4e9",
+      "day_number": 4,
+      "date": "2026-09-26",
+      "morning": [
+        "Tour of the St. Sophia Cathedral"
+      ],
+      "afternoon": [
+        "Visit the Chernobyl Museum"
+      ],
+      "evening": [
+        "Dinner at Ostannya Barykada"
+      ],
+      "estimated_cost": 55.0,
+      "transport_notes": "Public transport recommended for museum visits.",
+      "food_recommendations": [
+        "Ostannya Barykada"
+      ],
+      "notes": "Plan for some reflective time at the Chernobyl Museum."
+    },
+    {
+      "id": "56cf8f2ba61045609c8f6f381746c4c9",
+      "trip_id": "7741ffabf7cb4920b83b4c2a104ae4e9",
+      "day_number": 5,
+      "date": "2026-09-27",
+      "morning": [
+        "Visit the Maidan Nezalezhnosti"
+      ],
+      "afternoon": [
+        "Free time for last-minute shopping or sightseeing"
+      ],
+      "evening": [
+        "Departure from Kyiv"
+      ],
+      "estimated_cost": 20.0,
+      "transport_notes": "Walking around the city center.",
+      "food_recommendations": [],
+      "notes": "Enjoy a leisurely morning before departure."
+    }
+  ],
+  "budget": [
+    {
+      "id": "3b5d9524653048f68173c7d04bea9299",
+      "trip_id": "7741ffabf7cb4920b83b4c2a104ae4e9",
+      "category": "transport",
+      "amount": 600.0,
+      "currency": "GBP",
+      "notes": ""
+    },
+    {
+      "id": "52f4daa967cf41f8a16c0322a352642c",
+      "trip_id": "7741ffabf7cb4920b83b4c2a104ae4e9",
+      "category": "accommodation",
+      "amount": 500.0,
+      "currency": "GBP",
+      "notes": ""
+    },
+    {
+      "id": "dd225816706e4404a812d7b82eae2c6e",
+      "trip_id": "7741ffabf7cb4920b83b4c2a104ae4e9",
+      "category": "food",
+      "amount": 600.0,
+      "currency": "GBP",
+      "notes": ""
+    },
+    {
+      "id": "4a068b17313c437bb4e0933e1288064f",
+      "trip_id": "7741ffabf7cb4920b83b4c2a104ae4e9",
+      "category": "activities",
+      "amount": 500.0,
+      "currency": "GBP",
+      "notes": ""
+    },
+    {
+      "id": "d7548921da0a4509bdda227911918987",
+      "trip_id": "7741ffabf7cb4920b83b4c2a104ae4e9",
+      "category": "local_transport",
+      "amount": 100.0,
+      "currency": "GBP",
+      "notes": ""
+    },
+    {
+      "id": "34c6aa1ce14a4d6e9e0af9de78c409dc",
+      "trip_id": "7741ffabf7cb4920b83b4c2a104ae4e9",
+      "category": "shopping",
+      "amount": 200.0,
+      "currency": "GBP",
+      "notes": ""
+    },
+    {
+      "id": "8b92b4591e6f4e7d8cc8b2bc400a58b2",
+      "trip_id": "7741ffabf7cb4920b83b4c2a104ae4e9",
+      "category": "emergency",
+      "amount": 100.0,
+      "currency": "GBP",
+      "notes": ""
+    },
+    {
+      "id": "db659f88c774478a8e896ac14513b873",
+      "trip_id": "7741ffabf7cb4920b83b4c2a104ae4e9",
+      "category": "other",
+      "amount": 0.0,
+      "currency": "GBP",
+      "notes": "The estimated total budget of \u00a32700 exceeds the stated budget of \u00a32400. The transport costs include round-trip flights from Manchester to Kyiv for two travelers, while accommodation is based on mid-range hotel prices. Daily costs for food and activities are estimated at \u00a3210, and local transport and shopping have been included as well. Adjustments may be needed to fit within the stated budget."
+    }
+  ]
+}

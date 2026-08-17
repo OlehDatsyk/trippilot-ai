@@ -1,0 +1,51 @@
+# Environment
+.env
+.env.local
+
+# Python
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+*.coverage
+htmlcov/
+
+# Database
+data/*.db
+data/*.sqlite3
+*.db-journal
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Node (not used, but ignore just in case)
+node_modules/
+
+# Build artifacts
+dist/
+build/
+*.zip
+
+# Secrets / credentials / tokens - never commit these
+secrets/
+credentials.json
+token.json
+*.pem
+*.key

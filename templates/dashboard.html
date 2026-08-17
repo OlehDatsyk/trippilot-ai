@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}Dashboard - TripPilot AI{% endblock %}
+{% block page_title %}Dashboard{% endblock %}
+{% block content %}
+<section class="stat-grid" id="stat-grid">
+  <div class="stat-card"><span class="stat-label">Total Trips</span><span class="stat-value" id="stat-total">-</span></div>
+  <div class="stat-card"><span class="stat-label">Ready</span><span class="stat-value" id="stat-ready">-</span></div>
+  <div class="stat-card"><span class="stat-label">Planning</span><span class="stat-value" id="stat-planning">-</span></div>
+  <div class="stat-card"><span class="stat-label">Needs Info</span><span class="stat-value" id="stat-needs-info">-</span></div>
+  <div class="stat-card"><span class="stat-label">Total Budget Planned</span><span class="stat-value" id="stat-budget">-</span></div>
+  <div class="stat-card"><span class="stat-label">Provider Used</span><span class="stat-value" id="stat-provider">-</span></div>
+</section>
+
+<section class="panel">
+  <div class="panel-header">
+    <h2>Recent Trips</h2>
+    <a href="/trips" class="link">View all -></a>
+  </div>
+  <div id="recent-trips" class="trip-list"></div>
+</section>
+
+<section class="panel">
+  <div class="panel-header"><h2>Quick Plan</h2></div>
+  <p class="muted">Describe a trip and jump straight into planning.</p>
+  <div class="agent-run-box">
+    <textarea id="quick-request" rows="2" placeholder="e.g. Long weekend in Lisbon for two, mid-range budget, love food and beaches"></textarea>
+    <button id="quick-plan-btn" class="btn btn-primary">✈ Plan My Trip</button>
+  </div>
+</section>
+{% endblock %}
+{% block extra_scripts %}
+<script src="/static/js/dashboard.js"></script>
+{% endblock %}

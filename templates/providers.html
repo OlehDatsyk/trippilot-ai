@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block title %}AI Providers - TripPilot AI{% endblock %}
+{% block page_title %}AI Providers{% endblock %}
+{% block content %}
+<section class="panel">
+  <h2>AI Provider Status</h2>
+  <p class="muted">Configure API keys in your <code>.env</code> file. This page never displays actual keys.</p>
+  <div id="provider-status" class="provider-grid"></div>
+</section>
+
+<section class="panel">
+  <h2>Fallback Chain</h2>
+  <div id="fallback-chain" class="loading">Loading...</div>
+</section>
+
+<section class="panel">
+  <h2>Task Routing</h2>
+  <div id="task-routing" class="loading">Loading...</div>
+</section>
+
+<section class="panel">
+  <h2>External Data Providers</h2>
+  <p class="muted">Search, weather, and currency data - each falls back to clearly-labeled demo/estimate data when unconfigured.</p>
+  <div id="data-providers" class="provider-grid"></div>
+</section>
+
+<section class="panel">
+  <h2>Recent AI Usage</h2>
+  <div id="usage-list" class="loading">Loading...</div>
+</section>
+
+<section class="panel">
+  <h2>Agent Executions</h2>
+  <div id="executions-list" class="loading">Loading...</div>
+</section>
+{% endblock %}
+{% block extra_scripts %}
+<script src="/static/js/providers.js"></script>
+{% endblock %}

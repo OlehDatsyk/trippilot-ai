@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Research - TripPilot AI{% endblock %}
+{% block page_title %}Destination Research{% endblock %}
+{% block content %}
+<div class="detail-actions">
+  <a href="/trip/{{ trip_id }}" class="btn btn-ghost"><- Trip Details</a>
+  <button class="btn btn-primary" id="research-btn">🔎 Research Destination</button>
+  <button class="btn btn-secondary" id="weather-btn">🌤 Check Weather</button>
+</div>
+
+<section class="panel" id="research-panel">
+  <div class="loading">No research yet - click "Research Destination".</div>
+</section>
+
+<section class="panel hidden" id="weather-panel"></section>
+{% endblock %}
+{% block extra_scripts %}
+<script>const TRIP_ID = "{{ trip_id }}";</script>
+<script src="/static/js/research.js"></script>
+{% endblock %}

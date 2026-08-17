@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}Itinerary - TripPilot AI{% endblock %}
+{% block page_title %}Itinerary{% endblock %}
+{% block content %}
+<div class="detail-actions">
+  <a href="/trip/{{ trip_id }}" class="btn btn-ghost"><- Trip Details</a>
+  <button class="btn btn-primary" id="regenerate-btn">↻ Regenerate Itinerary</button>
+  <button class="btn btn-secondary" id="add-activity-btn">+ Add Activity</button>
+</div>
+
+<div id="itinerary-days" class="itinerary-days">
+  <div class="loading">Loading itinerary...</div>
+</div>
+
+<section class="panel">
+  <h2>Unscheduled Activities & Restaurants</h2>
+  <p class="muted">Suggested by the agent - drag these into a day, or add them manually via "Add Activity".</p>
+  <div id="activity-pool" class="activity-pool"></div>
+</section>
+{% endblock %}
+{% block extra_scripts %}
+<script>const TRIP_ID = "{{ trip_id }}";</script>
+<script src="/static/js/itinerary.js"></script>
+{% endblock %}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TripPilot AI - Your Autonomous Travel Planning Agent</title>
+<link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+<div class="landing">
+  <header class="landing-nav">
+    <div class="brand">
+      <span class="brand-mark">TP</span>
+      <strong>TripPilot AI</strong>
+    </div>
+    <nav>
+      <a href="/about">About</a>
+      <a href="/planner" class="btn btn-primary">Plan a Trip -></a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-badge">Multi-Provider AI Agent · OpenAI · Claude · Gemini</div>
+    <h1>An AI agent that actually plans your trip.</h1>
+    <p class="hero-sub">
+      Tell TripPilot AI where you want to go, and it plans the whole trip: destination research,
+      a day-by-day itinerary, activity and restaurant suggestions, and a realistic budget
+      breakdown - built with a real provider fallback chain, tool calling, and structured output,
+      not a single chat completion pretending to be an agent.
+    </p>
+    <div class="hero-actions">
+      <a href="/planner" class="btn btn-primary btn-lg">Plan My Trip</a>
+      <a href="/trips" class="btn btn-secondary btn-lg">View Example Trip</a>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="feature-card">
+      <div class="feature-ico">🧠</div>
+      <h3>Real Agentic Workflow</h3>
+      <p>Understands your request, extracts requirements, plans steps, researches, compares options, budgets, builds an itinerary, and reviews its own output.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-ico">🔀</div>
+      <h3>Multi-Provider + Fallback</h3>
+      <p>Routes tasks across OpenAI, Anthropic Claude, and Google Gemini, automatically failing over if a provider is unavailable.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-ico">🛠️</div>
+      <h3>Tool-Using Agent</h3>
+      <p>Calls real tools - destination search, weather, currency conversion, budget calculation - instead of pretending to take action.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-ico">🏷️</div>
+      <h3>Honest About Its Data</h3>
+      <p>Every price and forecast is clearly labeled live, estimated, or demo data. TripPilot AI never presents a guess as a verified fact.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-ico">📊</div>
+      <h3>Structured Output</h3>
+      <p>Every AI response is validated against a strict schema - requirements, research, itinerary, and budget are always machine-readable.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-ico">💰</div>
+      <h3>Real Budget Planning</h3>
+      <p>A full category breakdown (transport, accommodation, food, activities, and more) with remaining budget and per-person cost.</p>
+    </div>
+  </section>
+
+  <section class="workflow">
+    <h2>The Agent Workflow</h2>
+    <div class="workflow-steps">
+      <div class="wf-step">Understand</div><div class="wf-arrow">-></div>
+      <div class="wf-step">Extract Requirements</div><div class="wf-arrow">-></div>
+      <div class="wf-step">Plan</div><div class="wf-arrow">-></div>
+      <div class="wf-step">Research</div><div class="wf-arrow">-></div>
+      <div class="wf-step">Compare Options</div><div class="wf-arrow">-></div>
+      <div class="wf-step">Budget</div><div class="wf-arrow">-></div>
+      <div class="wf-step">Itinerary</div><div class="wf-arrow">-></div>
+      <div class="wf-step">Review</div><div class="wf-arrow">-></div>
+      <div class="wf-step">Final Plan</div>
+    </div>
+  </section>
+
+  <footer class="landing-footer">
+    <p>TripPilot AI - an AI engineering portfolio project by Oleh Datsyk. Built with FastAPI, SQLAlchemy, and vanilla JS. (Was made by Oleh Datsyk)</p>
+  </footer>
+</div>
+</body>
+</html>

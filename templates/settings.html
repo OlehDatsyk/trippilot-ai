@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+{% block title %}Settings - TripPilot AI{% endblock %}
+{% block page_title %}Settings{% endblock %}
+{% block content %}
+<section class="panel">
+  <h2>Travel Preferences</h2>
+  <div class="settings-form">
+    <label>Preferred AI Provider
+      <select id="pref-provider">
+        <option value="">Auto (use routing config)</option>
+        <option value="openai">OpenAI</option>
+        <option value="anthropic">Anthropic Claude</option>
+        <option value="gemini">Google Gemini</option>
+      </select>
+    </label>
+    <label>Preferred Currency
+      <select id="pref-currency">
+        <option>GBP</option><option>EUR</option><option>USD</option><option>CAD</option>
+        <option>AUD</option><option>UAH</option><option>CHF</option><option>JPY</option>
+      </select>
+    </label>
+    <label>Preferred Travel Style
+      <select id="pref-style">
+        <option value="mid-range">Mid-range</option>
+        <option value="budget">Budget</option>
+        <option value="backpacker">Backpacker</option>
+        <option value="luxury">Luxury</option>
+        <option value="family">Family</option>
+        <option value="romantic">Romantic</option>
+        <option value="business">Business</option>
+        <option value="adventure">Adventure</option>
+        <option value="cultural">Cultural</option>
+        <option value="relaxed">Relaxed</option>
+        <option value="food-focused">Food-focused</option>
+      </select>
+    </label>
+    <label>Preferred Pace
+      <select id="pref-pace">
+        <option value="relaxed">Relaxed</option>
+        <option value="moderate">Moderate</option>
+        <option value="packed">Packed</option>
+      </select>
+    </label>
+    <label>Preferred Accommodation Type
+      <select id="pref-accommodation">
+        <option value="hotel">Hotel</option>
+        <option value="hostel">Hostel</option>
+        <option value="apartment">Apartment</option>
+        <option value="guesthouse">Guesthouse</option>
+      </select>
+    </label>
+    <label>Favourite Destinations<input type="text" id="pref-destinations" placeholder="e.g. Rome, Lisbon, Kyoto"></label>
+    <label>Favourite Activities<input type="text" id="pref-activities" placeholder="e.g. museums, hiking, food tours"></label>
+    <label>Preferred Airlines (optional)<input type="text" id="pref-airlines" placeholder="e.g. British Airways"></label>
+    <label>Default Budget<input type="text" id="pref-budget" placeholder="e.g. 1200"></label>
+    <div class="reply-action-row">
+      <button id="save-prefs-btn" class="btn btn-primary">💾 Save Preferences</button>
+      <button id="clear-prefs-btn" class="btn btn-danger">🗑 Clear All Preferences</button>
+    </div>
+  </div>
+</section>
+{% endblock %}
+{% block extra_scripts %}
+<script src="/static/js/settings.js"></script>
+{% endblock %}

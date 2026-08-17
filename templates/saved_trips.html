@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Saved Trips - TripPilot AI{% endblock %}
+{% block page_title %}Saved Trips{% endblock %}
+{% block content %}
+<section class="toolbar">
+  <select id="filter-status">
+    <option value="">All Trips</option>
+    <option value="ready">Ready</option>
+    <option value="planning">Planning</option>
+    <option value="draft">Draft</option>
+    <option value="needs_info">Needs Info</option>
+  </select>
+  <a href="/planner" class="btn btn-primary">+ New Trip</a>
+</section>
+
+<section class="trip-list" id="trip-list">
+  <div class="loading">Loading trips...</div>
+</section>
+{% endblock %}
+{% block extra_scripts %}
+<script src="/static/js/saved_trips.js"></script>
+{% endblock %}

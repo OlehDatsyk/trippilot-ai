@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block title %}About - TripPilot AI{% endblock %}
+{% block page_title %}About TripPilot AI{% endblock %}
+{% block content %}
+<section class="panel">
+  <h2>What is TripPilot AI?</h2>
+  <p>TripPilot AI is an autonomous travel planning agent. Unlike a simple travel chatbot, it plans
+  multi-step workflows, calls tools, maintains structured state, researches destinations, compares
+  transport and accommodation options, calculates a realistic budget, and builds a day-by-day
+  itinerary - then reviews its own output for consistency before presenting a final plan.</p>
+</section>
+
+<section class="panel">
+  <h2>Available Tools</h2>
+  <div id="tools-list" class="loading">Loading...</div>
+</section>
+
+<section class="panel">
+  <h2>Data Honesty</h2>
+  <p>Every piece of information TripPilot AI shows you is labeled as <b>live</b> (from a configured
+  real API), an <b>estimate</b> (a documented heuristic or AI general-knowledge approximation), or
+  <b>demo</b> data (illustrative placeholder content). TripPilot AI never presents a guess as a
+  verified live price or availability.</p>
+</section>
+
+<section class="panel">
+  <h2>Architecture</h2>
+  <p class="muted">See <code>ARCHITECTURE.md</code> in the repository for the full technical breakdown of the
+  provider abstraction layer, fallback system, agent loop, and database design.</p>
+</section>
+{% endblock %}
+{% block extra_scripts %}
+<script src="/static/js/about.js"></script>
+{% endblock %}

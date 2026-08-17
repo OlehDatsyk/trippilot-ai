@@ -1,0 +1,56 @@
+# Render deployment blueprint for TripPilot AI.
+# https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: trippilot-ai
+    runtime: python
+    plan: free
+    region: oregon
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "uvicorn app:app --host 0.0.0.0 --port $PORT"
+    healthCheckPath: /api/health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: APP_SECRET_KEY
+        generateValue: true
+      - key: DATABASE_URL
+        value: sqlite:///./data/trippilot.db
+      - key: PRIMARY_AI_PROVIDER
+        value: openai
+      - key: FALLBACK_AI_PROVIDER
+        value: anthropic
+      - key: SECONDARY_FALLBACK_AI_PROVIDER
+        value: gemini
+      - key: OPENAI_MODEL
+        value: gpt-4o-mini
+      - key: ANTHROPIC_MODEL
+        value: claude-3-5-sonnet-20241022
+      - key: GEMINI_MODEL
+        value: gemini-1.5-flash
+      - key: SEARCH_PROVIDER
+        value: demo
+      - key: MAX_AGENT_ITERATIONS
+        value: "10"
+      - key: MAX_TOOL_CALLS
+        value: "25"
+      - key: MAX_SEARCH_RESULTS
+        value: "20"
+      - key: MAX_RETRIES
+        value: "2"
+      - key: AGENT_TIMEOUT_SECONDS
+        value: "60"
+      # Add your real API keys in the Render dashboard (Environment tab) -
+      # never commit them here.
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: SEARCH_API_KEY
+        sync: false
+      - key: WEATHER_API_KEY
+        sync: false
+      - key: CURRENCY_API_KEY
+        sync: false

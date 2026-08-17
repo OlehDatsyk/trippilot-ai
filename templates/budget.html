@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Budget - TripPilot AI{% endblock %}
+{% block page_title %}Budget{% endblock %}
+{% block content %}
+<div class="detail-actions">
+  <a href="/trip/{{ trip_id }}" class="btn btn-ghost"><- Trip Details</a>
+  <button class="btn btn-primary" id="recalculate-btn">↻ Recalculate Budget</button>
+</div>
+
+<section class="panel" id="budget-summary">
+  <div class="loading">Loading budget...</div>
+</section>
+
+<section class="panel">
+  <h2>Breakdown by Category</h2>
+  <div id="budget-chart" class="budget-chart"></div>
+</section>
+{% endblock %}
+{% block extra_scripts %}
+<script>const TRIP_ID = "{{ trip_id }}";</script>
+<script src="/static/js/budget.js"></script>
+{% endblock %}
