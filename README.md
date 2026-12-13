@@ -1,5 +1,9 @@
 # TripPilot AI
 
+> **Live demo:** [trippilot-ai-0z9v.onrender.com](https://trippilot-ai-0z9v.onrender.com) · **Repository:** [OlehDatsyk/trippilot-ai](https://github.com/OlehDatsyk/trippilot-ai)
+>
+> Hosted on Render's free plan, so the first visit after a quiet spell can take up to a minute while the service wakes up.
+
 TripPilot AI is an autonomous **AI travel planning agent** - not a simple travel
 chatbot. It plans multi-step workflows, calls real tools, maintains structured
 state throughout a run, researches destinations, compares transport and
