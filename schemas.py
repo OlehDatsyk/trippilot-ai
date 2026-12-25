@@ -230,6 +230,14 @@ class ExportRequest(BaseModel):
     format: Literal["markdown", "html", "txt", "json"] = "markdown"
 
 
+class CurrencyConvertRequest(BaseModel):
+    # Same defaults the endpoint applied before; a non-numeric or infinite
+    # amount is now a 422 instead of an unhandled TypeError (HTTP 500).
+    amount: float = Field(default=0, allow_inf_nan=False)
+    from_currency: str = "GBP"
+    to_currency: str = "GBP"
+
+
 # ---------------------------------------------------------------------------
 # Generic AI provider result wrapper
 # ---------------------------------------------------------------------------

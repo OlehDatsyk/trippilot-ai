@@ -102,6 +102,22 @@ def test_currency_convert_endpoint_works_without_api_key(client):
     assert data["data_mode"] in ("static_fallback", "live")
 
 
+def test_currency_convert_rejects_non_numeric_amount(client):
+    response = client.post("/api/currency/convert", json={"amount": "lots", "from_currency": "GBP", "to_currency": "EUR"})
+    assert response.status_code == 422
+
+
+def test_currency_convert_accepts_numeric_string_amount(client):
+    response = client.post("/api/currency/convert", json={"amount": "100", "from_currency": "GBP", "to_currency": "EUR"})
+    assert response.status_code == 200
+    assert response.json()["amount"] == 100
+
+
+def test_currency_convert_unsupported_currency_is_400(client):
+    response = client.post("/api/currency/convert", json={"amount": 5, "from_currency": "XXX", "to_currency": "EUR"})
+    assert response.status_code == 400
+
+
 def test_weather_endpoint_returns_labeled_data_mode(client):
     response = client.get("/api/weather", params={"destination": "Lisbon", "month": 9})
     assert response.status_code == 200
