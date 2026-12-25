@@ -34,6 +34,7 @@ from config import get_settings
 from database import get_db, init_db
 from provider_router import get_router
 from schemas import (
+    CurrencyConvertRequest,
     ExportRequest,
     PlanTripRequest,
     RegenerateSectionRequest,
@@ -477,10 +478,8 @@ def weather_endpoint(destination: str, month: Optional[int] = None):
 
 
 @app.post("/api/currency/convert")
-def currency_convert_endpoint(payload: dict):
-    result = travel_tools.convert_currency(
-        payload.get("amount", 0), payload.get("from_currency", "GBP"), payload.get("to_currency", "GBP")
-    )
+def currency_convert_endpoint(payload: CurrencyConvertRequest):
+    result = travel_tools.convert_currency(payload.amount, payload.from_currency, payload.to_currency)
     if "error" in result:
         raise HTTPException(400, result["error"])
     return result
