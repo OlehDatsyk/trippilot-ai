@@ -34,12 +34,13 @@ final plan to the user.
 12. [Installation](#installation)
 13. [Environment Configuration](#environment-configuration)
 14. [Running Locally](#running-locally)
-15. [Demo Mode](#demo-mode)
-16. [Pushing to GitHub](#pushing-to-github)
-17. [Deploying to Render](#deploying-to-render)
-18. [Deploying to Railway](#deploying-to-railway)
-19. [Troubleshooting](#troubleshooting)
-20. [Future Improvements](#future-improvements)
+15. [Running Tests](#running-tests)
+16. [Demo Mode](#demo-mode)
+17. [Pushing to GitHub](#pushing-to-github)
+18. [Deploying to Render](#deploying-to-render)
+19. [Deploying to Railway](#deploying-to-railway)
+20. [Troubleshooting](#troubleshooting)
+21. [Future Improvements](#future-improvements)
 
 ---
 
@@ -274,6 +275,16 @@ uvicorn app:app --host 127.0.0.1 --port 8000 --reload
 ```
 
 Then open <http://localhost:8000>.
+
+## Running Tests
+
+```bash
+pip install -r requirements.txt
+python -m pytest
+```
+
+The 35 tests use fakes for the AI providers and need no network access, so the suite runs offline with no API keys.
+GitHub Actions runs it on every push to `main` and every pull request.
 
 ## Demo Mode
 
