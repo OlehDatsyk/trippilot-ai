@@ -9,7 +9,7 @@ from __future__ import annotations
 
 from typing import Any, Literal, Optional
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, ConfigDict, Field
 
 # ---------------------------------------------------------------------------
 # Enums (as Literals for lightweight validation + easy JSON schema export)
@@ -222,8 +222,7 @@ class SettingsUpdateRequest(BaseModel):
     preferred_airlines: Optional[str] = None
     default_budget: Optional[str] = None
 
-    class Config:
-        extra = "allow"
+    model_config = ConfigDict(extra="allow")
 
 
 class ExportRequest(BaseModel):

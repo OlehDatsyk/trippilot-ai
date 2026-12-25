@@ -42,6 +42,12 @@ from schemas import (
 from search_provider import SearchProviderError, get_search_provider
 from weather_provider import WeatherProviderError, get_weather_provider
 
+
+def _utc_now() -> datetime.datetime:
+    """Naive UTC "now", as the deprecated datetime.utcnow() returned."""
+    return datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None)
+
+
 # ---------------------------------------------------------------------------
 # Deterministic estimate tables for transport/accommodation (NOT live data -
 # always returned with data_mode="estimate"). These are simple, documented
@@ -477,7 +483,7 @@ def get_weather(destination: str, month: Optional[int] = None) -> dict[str, Any]
 # get_current_date
 # ---------------------------------------------------------------------------
 def get_current_date() -> dict[str, Any]:
-    now = datetime.datetime.utcnow()
+    now = _utc_now()
     return {"iso_date": now.date().isoformat(), "iso_datetime": now.isoformat(), "weekday": now.strftime("%A")}
 
 
@@ -573,7 +579,7 @@ def export_itinerary(db: Session, trip_id: str, fmt: str = "markdown") -> dict[s
 
     os.makedirs("data/exports", exist_ok=True)
     ext = {"markdown": "md", "html": "html", "txt": "txt", "json": "json"}.get(fmt, "md")
-    filename = f"data/exports/trippilot_{trip_id[:8]}_{datetime.datetime.utcnow().strftime('%Y%m%d_%H%M%S')}.{ext}"
+    filename = f"data/exports/trippilot_{trip_id[:8]}_{_utc_now().strftime('%Y%m%d_%H%M%S')}.{ext}"
     with open(filename, "w", encoding="utf-8") as fh:
         fh.write(content)
 
