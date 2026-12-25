@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import logging
 import time
+from contextlib import asynccontextmanager
 from typing import Optional
 
 from fastapi import Depends, FastAPI, HTTPException, Request
@@ -54,7 +55,14 @@ logging.basicConfig(
 )
 logger = logging.getLogger("trippilot.app")
 
+@asynccontextmanager
+async def lifespan(_app: FastAPI):
+    on_startup()
+    yield
+
+
 app = FastAPI(
+    lifespan=lifespan,
     title="TripPilot AI",
     description="An autonomous AI travel planning agent that researches destinations, builds itineraries, and estimates budgets.",
     version=settings.app_version,
@@ -92,7 +100,6 @@ async def unhandled_exception_handler(request: Request, exc: Exception):
 # ---------------------------------------------------------------------------
 # Startup: create tables + seed one example trip
 # ---------------------------------------------------------------------------
-@app.on_event("startup")
 def on_startup() -> None:
     init_db()
     _seed_demo_trip()
